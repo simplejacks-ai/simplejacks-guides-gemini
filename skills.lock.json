@@ -1,31 +1,31 @@
 {
   "schemaVersion": "simplejacks.skill-source-lock.v1",
   "repository": "hopperlabs-ai-domain-apps-tax/hopper-domain-app-ca-software-tax",
-  "revision": "6d4c83908daad8d6958706e92360d34859275df3",
+  "revision": "b163a1a832bdd4e24baff23239c1a452f7cba64b",
   "skills": [
     {
       "name": "sb122-buyer-quote-review",
       "sourcePath": "skills/sb122-buyer-quote-review/SKILL.md",
       "file": "skills/sb122-buyer-quote-review/SKILL.md",
-      "sha256": "dadbc3a27220d920e5e0f965a0bf121cfc5335fa734aeaa85223b6adbe69a53a"
+      "sha256": "08dd55b9b47af66a997b897e9e8539aa96ca10d2b454b12080d6eb1506364a7e"
     },
     {
       "name": "sb122-ap-stack-triage",
       "sourcePath": "skills/sb122-ap-stack-triage/SKILL.md",
       "file": "skills/sb122-ap-stack-triage/SKILL.md",
-      "sha256": "09a96a8c39a30f64eda14107c7a1b4188a3bea88b6f18a2283fb872dd2983281"
+      "sha256": "4caf197eb86e375d6b78788043858bbc88c982b7878412edcd5208b4a99526ce"
     },
     {
       "name": "sb122-invoice-audit",
       "sourcePath": "skills/sb122-invoice-audit/SKILL.md",
       "file": "skills/sb122-invoice-audit/SKILL.md",
-      "sha256": "e32332e4cc237b97050b9a4a152fa4caf41175ec2351aaf0684eb70c36faa6ce"
+      "sha256": "db10bae7097f3d9f560efef1f46a40e2ba009cd71a85d3df069e27d2256f6c1c"
     },
     {
       "name": "sb122-seller-readiness",
       "sourcePath": "skills/sb122-seller-readiness/SKILL.md",
       "file": "skills/sb122-seller-readiness/SKILL.md",
-      "sha256": "197a10fc2b6cbda2c968a28608685c2525ba5de2279f2043395cb8582cc616e6"
+      "sha256": "56c5acf051c4af8b39d3543fe3835968a6d0059fb6c54d71e7ecb4b4cd9b233c"
     }
   ]
 }
