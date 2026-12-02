@@ -22,7 +22,7 @@ The extension includes both public connectors and four workflow skills under ski
 
 ## Codex
 
-`codex mcp add simplejacks-hub --url https://simplejacks.ai/api/mcp`
+`codex mcp add simplejacks-hub --url https://simplejacks.ai/api/mcp/`
 
 `codex mcp add plain-statute-ca --url https://app.ca-software-tax.guides.simplejacks.ai/api/mcp`
 
@@ -32,7 +32,7 @@ Both endpoints use public HTTPS. Adding a server does not install the four workf
 
 Open **Plugins**, select **+ → Add custom MCP server**, enter one endpoint below, select no authentication for these public tools, acknowledge the warning and create the plugin. Add the second endpoint separately. Account/workspace permissions apply; creating a private connection is separate from directory publication. [Current OpenAI instructions](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
 
-- Guide hub: https://simplejacks.ai/api/mcp
+- Guide hub: https://simplejacks.ai/api/mcp/
 - California tools: https://app.ca-software-tax.guides.simplejacks.ai/api/mcp
 
 ## Claude web, Desktop and Excel
@@ -54,7 +54,7 @@ Merge workflows/cursor/.cursor into a project for Cursor, or workflows/vscode/.v
 These read-only JSON-RPC initialize requests check the endpoint, not every tool, file export or host UI:
 
 ```sh
-curl -fsS 'https://simplejacks.ai/api/mcp' -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' --data '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"simplejacks-setup-check","version":"1"}}}'
+curl -fsS 'https://simplejacks.ai/api/mcp/' -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' --data '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"simplejacks-setup-check","version":"1"}}}'
 curl -fsS 'https://app.ca-software-tax.guides.simplejacks.ai/api/mcp' -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' --data '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"simplejacks-setup-check","version":"1"}}}'
 ```
 
@@ -65,13 +65,16 @@ For guide arithmetic, discover the schema with get_guide, then call **summarize_
 Install the composed archive with Node.js 20 or later:
 
 ```sh
-npm install --global https://simplejacks.ai/developers/cli/simplejacks-cli-0.2.2.tgz
+npm install --global https://simplejacks.ai/developers/cli/simplejacks-cli-0.2.3.tgz
 sj tool hub get_guide --input guide.json --json
 sj tool ca review_software_quote --input quote.json --detail full
+sj tool ca <returned-tool-name> --api-url https://<domain-origin> --input task.json --json
 sj mcp
 sj guide new equipment-checkout --destination ./equipment-checkout-draft
 sj guide check ./equipment-checkout-draft
 ```
+
+A future qualified guide’s returned domain tool uses the same client with --api-url set to its advertised origin; no new domain switch is needed. This endpoint override sends the tool call to /api/mcp on that origin. Public domains need no token; the legacy SJ_API_TOKEN option, when set, is sent to the selected domain.
 
 The input file is a JSON object (for example guide.json is {"id":"bank-reconciliation"}); use --input - for standard input. Tool text mode prints actual MCP text; --json preserves the complete CallToolResult. Follow any explicit material continuation. Conflicting detail flags fail. sj mcp runs the actual published guide modules offline, with bundled owner-pinned blank templates; remote domain tools require their public connector. Guide drafts do not publish themselves, and missing source/review/evaluation receipts remain unresolved. Legacy commands are retained. [CLI source and integrity](https://simplejacks.ai/developers/cli/source.lock.json).
 

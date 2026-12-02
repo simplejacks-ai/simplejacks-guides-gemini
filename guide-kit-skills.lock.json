@@ -5,44 +5,44 @@
     {
       "name": "simplejacks-bank-reconciliation",
       "guide_id": "bank-reconciliation",
-      "content_sha256": "6483eebcc5f3d7acc269dadd8e1fa3492d72d2cb73bf94578060daf6d047f073",
+      "content_sha256": "c20ae3284f55f8ed277e2fe10ffa561826072a8e8e05ea852badb5d925358e25",
       "file": "simplejacks-site-guides/kit/guides/bank-reconciliation/skill/SKILL.md",
-      "sha256": "00e4401b0d36f340ae089a1f377ba2e1086bf31115a5f956e19e168d84ff8aae"
+      "sha256": "7feca502d40098a1d2ce8054777c97d1a6f99b6f9702acd86848edae4f2d9e91"
     },
     {
       "name": "simplejacks-ca-software-tax",
       "guide_id": "ca-software-tax",
-      "content_sha256": "8f5459d695d06894d8bcd3aaea18550eba659d9fe6ea38b073d16023fd122187",
+      "content_sha256": "e6e894039005553d7ede0b4b0f917a9849b153e729d02a8510077850754b953f",
       "file": "simplejacks-site-guides/kit/guides/ca-software-tax/skill/SKILL.md",
-      "sha256": "0823de8740caa40bb3874eef0f65c7bdf0b7051b3ff32f4c506796307e81714c"
+      "sha256": "cbe75f9652a862a7f2d66c40b2936b539cb8588cd07d3946b0aea3d474bac8c9"
     },
     {
       "name": "simplejacks-enrolled-agent-exam",
       "guide_id": "enrolled-agent-exam",
-      "content_sha256": "6f04ca2875c6f8da7ddcb3ba576940a399f2d36bae49c47c4ab2e4a9e54a0b8c",
+      "content_sha256": "e124e7c0630ac2ed82adc113fe5485cdca9893e2d1c1680a501487d177c771ea",
       "file": "simplejacks-site-guides/kit/guides/enrolled-agent-exam/skill/SKILL.md",
-      "sha256": "beeb39d89e69910e29d8ec2524270563e84c7b3d4845ae4a5b57d381c38b6444"
+      "sha256": "a4b5b2af8ad686bb8acb98f2302c50ccb92924cb0c438f1dd123a4c04a802910"
     },
     {
       "name": "simplejacks-payroll-cash-forecast",
       "guide_id": "payroll-cash-forecast",
-      "content_sha256": "63efdbb910dcfeea3ab02b9289f6c45f64caa30f720f8a0779109216c521be92",
+      "content_sha256": "6328b0d516640dcc38e17fd82b9b8cc2a4d96306bb007c475b3a3b9d3d9d25f6",
       "file": "simplejacks-site-guides/kit/guides/payroll-cash-forecast/skill/SKILL.md",
-      "sha256": "706c7c91231888b332f4d22618e60cd35861ab6c0d90d398d6388ea9b795aceb"
+      "sha256": "52596581f4eb9c0826d7efcc11a0808190313710b6191b2a2ebc8e3b5db1b07b"
     },
     {
       "name": "simplejacks-profit-and-loss",
       "guide_id": "profit-and-loss",
-      "content_sha256": "7832b6bdd4a1d73c9a8f27e29d951c8758c3a90508bfb29694f7012011d89856",
+      "content_sha256": "33c1a49099a59af3bde37ce4940ee1310578f02cec60c34644909e890ef22226",
       "file": "simplejacks-site-guides/kit/guides/profit-and-loss/skill/SKILL.md",
-      "sha256": "fc19068cbb850090e4c42888f833bc0c4f9763f84286330b40ddb637c123378b"
+      "sha256": "05b26ac5e6e57c0e2834a65f5413d5f53725746c9caf98d38733e198f3acb5cb"
     },
     {
       "name": "simplejacks-stripe-payouts",
       "guide_id": "stripe-payouts",
-      "content_sha256": "aa3917085e44f1285cce5fb99c9d1ec6e0d06e2522e53e72b0577b0bb7a4e743",
+      "content_sha256": "d73b3a59f0f2694d49e54eea50138acb642cdd3aab787e959e8c060870d7c930",
       "file": "simplejacks-site-guides/kit/guides/stripe-payouts/skill/SKILL.md",
-      "sha256": "97b6714fba12a9004bf782cfc1e86b17e256ea3c235613f57693a848874a8f7b"
+      "sha256": "5d6fad81a5a3691d39c69a347b480ac0c9ae30817f5d1daecbc49ae58d4faee6"
     }
   ]
 }

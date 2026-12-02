@@ -4,7 +4,7 @@
   "description": "Review California software quotes, triage AP spending, audit invoices and prepare seller workpapers.",
   "mcpServers": {
     "simplejacks-hub": {
-      "httpUrl": "https://simplejacks.ai/api/mcp"
+      "httpUrl": "https://simplejacks.ai/api/mcp/"
     },
     "plain-statute-ca": {
       "httpUrl": "https://app.ca-software-tax.guides.simplejacks.ai/api/mcp"

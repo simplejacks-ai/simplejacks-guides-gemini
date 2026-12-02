@@ -17,6 +17,8 @@ Start with the reader’s concrete question and next action. Use plain language 
 
 Read the declared source snapshot and review scope before answering. Missing facts and missing source-byte receipts remain unknown.
 
+Before a task, read any supplied attachments and extract candidate structured facts matching the declared input schema. Identify the page, sheet or row for each fact; confirm the period, units, amount signs and ambiguities before execution. Distinguish user-supplied facts from verified records. Never replace missing facts with sample values or zeros. Unparsed notes/document_text remain context, not extracted facts; obtain permission before sending private material to a separate domain connector.
+
 ## Read Plan cash before payroll and its source/review scope
 Use get_guide. Input schema and expected output fields are in tasks.yaml. Use only explicitly supplied facts.
 
