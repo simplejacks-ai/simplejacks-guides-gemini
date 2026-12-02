@@ -1,0 +1,14 @@
+{
+  "name": "simplejacks-ca-workflows",
+  "version": "1.3.0",
+  "description": "Review California software quotes, triage AP spending, audit invoices and prepare seller workpapers.",
+  "mcpServers": {
+    "simplejacks-hub": {
+      "httpUrl": "https://simplejacks.ai/api/mcp"
+    },
+    "plain-statute-ca": {
+      "httpUrl": "https://app.ca-software-tax.guides.simplejacks.ai/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
