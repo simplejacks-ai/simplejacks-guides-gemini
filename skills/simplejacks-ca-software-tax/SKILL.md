@@ -1,0 +1,31 @@
+---
+
+name: simplejacks-ca-software-tax
+
+description: "Read a software quote, match the contract dates to the guidance, and find the records you need before you check an invoice."
+
+---
+
+# California Sales Tax on Software & SaaS
+
+Read the declared source snapshot and review scope before answering. Missing facts and missing source-byte receipts remain unknown.
+
+## Read California Sales Tax on Software & SaaS and its source/review scope
+Use get_guide. Input schema and expected output fields are in tasks.yaml. Use only explicitly supplied facts.
+
+## Review a California buyer software quote
+Use review_software_quote. Input schema and expected output fields are in tasks.yaml. Enable the named domain connector separately and retrieve its actual schema.
+
+## Check a vendor invoice
+Use audit_vendor_invoice. Input schema and expected output fields are in tasks.yaml. Enable the named domain connector separately and retrieve its actual schema.
+
+## Create buyer and seller workpapers
+Use generate_workpaper_package. Input schema and expected output fields are in tasks.yaml. Enable the named domain connector separately and retrieve its actual schema.
+
+## Review seller readiness
+Use evaluate_seller_readiness. Input schema and expected output fields are in tasks.yaml. Enable the named domain connector separately and retrieve its actual schema.
+
+## Look up a California street-address rate
+Use lookup_cdtfa_rate. Input schema and expected output fields are in tasks.yaml. Enable the named domain connector separately and retrieve its actual schema.
+
+Preserve complete material links and explicit paging instructions. Kit definitions do not establish an executed evaluation pass, CPA review, current law or professional qualification.

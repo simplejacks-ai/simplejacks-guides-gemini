@@ -37,7 +37,7 @@ Open **Plugins**, select **+ → Add custom MCP server**, enter one endpoint bel
 
 ## Claude web, Desktop and Excel
 
-In Claude or Claude Desktop, open **Customize → Connectors → Add custom connector** and add the required endpoint with **No sign in**. Enable it in your conversation. Custom connections are brokered through your Claude account. Upload the four skill ZIPs through **Customize → Skills** and enable them; code execution and administrator policy affect availability. You can also upload the California plugin ZIP where the client offers custom plugin upload. [Remote connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp), [custom skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+In Claude or Claude Desktop, open **Customize → Connectors → Add → Custom → Web** (also shown as **Add custom connector** in some accounts) and add the required endpoint with **No sign in**. Enable it in your conversation. Custom connections are brokered through your Claude account. Upload the four skill ZIPs through **Customize → Skills** and enable them; code execution and administrator policy affect availability. You can also upload the California plugin ZIP where the client offers custom plugin upload. [Remote connectors](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp), [custom skills](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 Claude for Excel uses connectors and enabled skills from the same Claude account, subject to add-in support and workspace policy. Enable them in Claude first, then select the relevant skill or describe the task in the Excel sidebar. This installer does not itself install Microsoft's add-in or guarantee workbook/file handling in every host. [Claude for Excel](https://claude.com/docs/office-agents/excel), [connectors and skills](https://claude.com/docs/office-agents/connectors-and-skills).
 
@@ -58,8 +58,23 @@ curl -fsS 'https://simplejacks.ai/api/mcp' -H 'Content-Type: application/json' -
 curl -fsS 'https://app.ca-software-tax.guides.simplejacks.ai/api/mcp' -H 'Content-Type: application/json' -H 'Accept: application/json, text/event-stream' --data '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-11-25","capabilities":{},"clientInfo":{"name":"simplejacks-setup-check","version":"1"}}}'
 ```
 
-For guide arithmetic, discover the schema with get_guide, then call **run_guide_scenario({guide_id, operation?, arguments})**. The four older arithmetic names are retained only for legacy callers. Use explicit facts in exact USD cents; unknown inputs remain unknown. Workbook generation and private domain operations have their own limits and consent requirements. Public discovery is not a private ledger connection or professional tax qualification.
+For guide arithmetic, discover the schema with get_guide, then call **summarize_guide({guide_id, operation?, inputs})**. The four older arithmetic names are retained only for legacy callers. Use explicit facts in exact USD cents; unknown inputs remain unknown. Workbook generation and private domain operations have their own limits and consent requirements. Public discovery is not a private ledger connection or professional tax qualification.
+
+## Terminal and offline MCP
+
+Install the composed archive with Node.js 20 or later:
+
+```sh
+npm install --global https://simplejacks.ai/developers/cli/simplejacks-cli-0.2.2.tgz
+sj tool hub get_guide --input guide.json --json
+sj tool ca review_software_quote --input quote.json --detail full
+sj mcp
+sj guide new equipment-checkout --destination ./equipment-checkout-draft
+sj guide check ./equipment-checkout-draft
+```
+
+The input file is a JSON object (for example guide.json is {"id":"bank-reconciliation"}); use --input - for standard input. Tool text mode prints actual MCP text; --json preserves the complete CallToolResult. Follow any explicit material continuation. Conflicting detail flags fail. sj mcp runs the actual published guide modules offline, with bundled owner-pinned blank templates; remote domain tools require their public connector. Guide drafts do not publish themselves, and missing source/review/evaluation receipts remain unresolved. Legacy commands are retained. [CLI source and integrity](https://simplejacks.ai/developers/cli/source.lock.json).
 
 ## Provenance and status
 
-Four SB 122 skills are exact bytes from **hopperlabs-ai-domain-apps-tax/hopper-domain-app-ca-software-tax** at **6d4c83908daad8d6958706e92360d34859275df3**. skills.lock.json identifies source paths and SHA-256 hashes. They preserve exclusions, rule versions and educational limitations; an installer is not a second rule engine. Source and direct-install publication, actual client installation, host-specific acceptance and directory submission are separate states. No npm registry or third-party directory acceptance is claimed.
+Four SB 122 skills are exact bytes from **hopperlabs-ai-domain-apps-tax/hopper-domain-app-ca-software-tax** at **b163a1a832bdd4e24baff23239c1a452f7cba64b**. skills.lock.json identifies source paths and SHA-256 hashes. They preserve exclusions, rule versions and educational limitations; an installer is not a second rule engine. Source and direct-install publication, actual client installation, host-specific acceptance and directory submission are separate states. No npm registry or third-party directory acceptance is claimed.

@@ -1,0 +1,19 @@
+---
+
+name: simplejacks-profit-and-loss
+
+description: "Find what drove profit, compare periods fairly, and turn a monthly P&L into a short list of decisions."
+
+---
+
+# Small business profit and loss statement
+
+Read the declared source snapshot and review scope before answering. Missing facts and missing source-byte receipts remain unknown.
+
+## Read Small business profit and loss statement and its source/review scope
+Use get_guide. Input schema and expected output fields are in tasks.yaml. Use only explicitly supplied facts.
+
+## Compare two profit and loss periods
+Use summarize_guide with operation summarize_guide_profit_and_loss. Input schema and expected output fields are in tasks.yaml. Use only explicitly supplied facts.
+
+Preserve complete material links and explicit paging instructions. Kit definitions do not establish an executed evaluation pass, CPA review, current law or professional qualification.
