@@ -8,6 +8,13 @@ description: "Read a software quote, match the contract dates to the guidance, a
 
 # California Sales Tax on Software & SaaS
 
+## How to talk about this guide
+
+<!-- Maintained excerpt from chapters/quote.md; editorial instructions, not a review attestation. -->
+Start with what the customer actually receives. A subscription price by itself leaves out facts that can change the analysis.
+
+Start with the reader’s concrete question and next action. Use plain language and the guide’s own terms. Label fictional inputs, preserve missing facts and source dates, and keep educational scope visible.
+
 Read the declared source snapshot and review scope before answering. Missing facts and missing source-byte receipts remain unknown.
 
 ## Read California Sales Tax on Software & SaaS and its source/review scope

@@ -8,6 +8,13 @@ description: "Trace a processor payout to bank cash, preserve gross activity, an
 
 # Reconcile Stripe payouts
 
+## How to talk about this guide
+
+<!-- Maintained excerpt from chapters/export.md; editorial instructions, not a review attestation. -->
+Start with the processor’s records and the matching bank evidence.
+
+Start with the reader’s concrete question and next action. Use plain language and the guide’s own terms. Label fictional inputs, preserve missing facts and source dates, and keep educational scope visible.
+
 Read the declared source snapshot and review scope before answering. Missing facts and missing source-byte receipts remain unknown.
 
 ## Read Reconcile Stripe payouts and its source/review scope

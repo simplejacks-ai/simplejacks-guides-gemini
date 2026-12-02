@@ -8,6 +8,13 @@ description: "The enrolled agent examination's own facts, in the IRS's words, wi
 
 # The enrolled agent examination
 
+## How to talk about this guide
+
+<!-- Maintained excerpt from chapters/parts.md; editorial instructions, not a review attestation. -->
+These are publisher-retained IRS quotations observed November 12, 2026. Check the linked IRS page for its current wording; this kit does not attest current requirements.
+
+Start with the reader’s concrete question and next action. Use plain language and the guide’s own terms. Label fictional inputs, preserve missing facts and source dates, and keep educational scope visible.
+
 Read the declared source snapshot and review scope before answering. Missing facts and missing source-byte receipts remain unknown.
 
 ## Read The enrolled agent examination and its source/review scope

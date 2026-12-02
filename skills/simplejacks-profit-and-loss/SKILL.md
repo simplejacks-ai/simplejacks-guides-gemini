@@ -8,6 +8,13 @@ description: "Find what drove profit, compare periods fairly, and turn a monthly
 
 # Small business profit and loss statement
 
+## How to talk about this guide
+
+<!-- Maintained excerpt from chapters/prepare.md; editorial instructions, not a review attestation. -->
+A useful comparison begins with the same business, reporting basis and span of time.
+
+Start with the reader’s concrete question and next action. Use plain language and the guide’s own terms. Label fictional inputs, preserve missing facts and source dates, and keep educational scope visible.
+
 Read the declared source snapshot and review scope before answering. Missing facts and missing source-byte receipts remain unknown.
 
 ## Read Small business profit and loss statement and its source/review scope
