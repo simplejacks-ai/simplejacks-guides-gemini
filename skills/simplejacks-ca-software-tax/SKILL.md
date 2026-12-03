@@ -2,7 +2,7 @@
 
 name: simplejacks-ca-software-tax
 
-description: "Read a software quote, match the contract dates to the guidance, and find the records you need before you check an invoice."
+description: "Check a software purchase or sale from January 1, 2027, or estimate a year of tax on a software list at your street address."
 
 ---
 

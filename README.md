@@ -2,6 +2,29 @@
 
 Direct-install distribution, version 1.3.0. Public GitHub mirrors are installation sources; they are not directory listings or client endorsement. Directory submissions remain gated on the P0–2 acceptance work. Review a connector's permissions before enabling it.
 
+## One-click connect and machine discovery
+
+- [Open in Claude (pre-filled prompt)](https://claude.ai/new?q=Use%20the%20Simple%20Jacks%20public%20guide%20hub%20(https%3A%2F%2Fsimplejacks.ai%2Fapi%2Fmcp%2F)%20or%20read%20https%3A%2F%2Fsimplejacks.ai%2Fguides%2F%20to%20find%20the%20published%20guide%20for%20my%20question%2C%20cite%20its%20source%20dates%20and%20limitations%2C%20and%20show%20how%20to%20open%20the%20blank%20or%20sample%20workbook.)
+- [Open in ChatGPT (pre-filled prompt)](https://chatgpt.com/?q=Use%20the%20Simple%20Jacks%20public%20guide%20hub%20(https%3A%2F%2Fsimplejacks.ai%2Fapi%2Fmcp%2F)%20or%20read%20https%3A%2F%2Fsimplejacks.ai%2Fguides%2F%20to%20find%20the%20published%20guide%20for%20my%20question%2C%20cite%20its%20source%20dates%20and%20limitations%2C%20and%20show%20how%20to%20open%20the%20blank%20or%20sample%20workbook.)
+- [Install in Cursor (one-click MCP deeplink)](cursor://anysphere.cursor-deeplink/mcp/install?name=simplejacks-hub&config=eyJ1cmwiOiJodHRwczovL3NpbXBsZWphY2tzLmFpL2FwaS9tY3AvIn0=)
+- [Install in VS Code (one-click MCP deeplink)](vscode:mcp/install?%7B%22name%22%3A%22simplejacks-hub%22%2C%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fsimplejacks.ai%2Fapi%2Fmcp%2F%22%7D)
+
+Install all published Agent Skills via CLI:
+
+```sh
+npx skills add https://simplejacks.ai
+```
+
+Machine discovery manifests and registry descriptors:
+
+- MCP server card (SEP-1649): https://simplejacks.ai/.well-known/mcp/server-card.json
+- Agent Skills discovery index (RFC v0.2.0): https://simplejacks.ai/.well-known/agent-skills/index.json
+- API catalog (RFC 9727): https://simplejacks.ai/.well-known/api-catalog
+- OAuth protected resource metadata (RFC 9728): https://simplejacks.ai/.well-known/oauth-protected-resource
+- Read-only directory MCP endpoint: https://simplejacks.ai/api/mcp-readonly/ (descriptor: https://simplejacks.ai/developers/registry/readonly/server.json)
+- Site directory MCP endpoint: https://jackbot.simplejacks.ai/mcp (descriptor: https://simplejacks.ai/developers/registry/site-directory/server.json)
+- Marketplace submission bundles (ready, pending owner legal and mailbox): https://simplejacks.ai/developers/submissions/chatgpt-app-manifest.json and https://simplejacks.ai/developers/submissions/claude-connector-manifest.json
+
 ## Claude Code
 
 Install the curated marketplace and California workflow plugin:

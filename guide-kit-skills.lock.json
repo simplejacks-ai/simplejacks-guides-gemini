@@ -12,9 +12,9 @@
     {
       "name": "simplejacks-ca-software-tax",
       "guide_id": "ca-software-tax",
-      "content_sha256": "e6e894039005553d7ede0b4b0f917a9849b153e729d02a8510077850754b953f",
+      "content_sha256": "16dae99ff0f43924e21c31bc11a2ad322dfeacf4fe972fdf6ba8379250fa3e6f",
       "file": "simplejacks-site-guides/kit/guides/ca-software-tax/skill/SKILL.md",
-      "sha256": "cbe75f9652a862a7f2d66c40b2936b539cb8588cd07d3946b0aea3d474bac8c9"
+      "sha256": "c12d49963ccd7fc54fd0948fb57519a163348493cff261d2cc12c98a139b727f"
     },
     {
       "name": "simplejacks-enrolled-agent-exam",
